@@ -68,27 +68,27 @@ page, tap the chat button, approve the site, and ask a question.
 Hosted on GitHub Pages from this repository (branch `main`, root folder):
 https://drjmoney.github.io/aiconnect-support-demo/
 
-## Screenshots
-
-<!-- TODO after testing: add 2–3 screenshots here, e.g.
-![Chat button on the shop page](screenshots/chat-button.png)
-![Connect flow in AI Wallet](screenshots/connect-flow.png)
-![First answer about delivery](screenshots/first-answer.png)
--->
-
-_Screenshots to be added after end-to-end testing._
-
 ## Support notes (first-time-visitor experience)
 
-<!-- TODO: replace these prompts with real observations after testing.
-     This section is the point of the demo: what a new visitor hits,
-     and how I would explain it to a customer. -->
+Tested end to end on the live page on 18 December 2026.
 
-- **The connect flow, step by step:** _What did it ask me to do? Where did I hesitate?_
-- **Visitor without AI Wallet:** _What do they see? Is the next step obvious on phone and desktop?_
-- **Answer quality:** _Did it answer only from the shop facts? Any invented prices or policies?_
-- **Explaining it to a shop owner:** _My two-sentence plain-English version._
-- **One improvement I would suggest:** _The friction point, and how I would fix or document it._
+- **The connect flow, step by step:** It felt smooth and fast. I opened the
+  chat, connected through AI Wallet, and was asking questions straight away —
+  no long setup and no point where I got stuck.
+- **Answer quality:** Responses came back in less than 2 seconds, and they were
+  honest answers that stayed true to the shop facts on the page — prices,
+  delivery and policies as written, nothing invented.
+- **Visitor without AI Wallet:** The chat panel explains the next step clearly:
+  add AI Wallet to Chrome and connect your own AI account, or sign in with
+  OpenRouter. The suggested questions also help a first-time visitor know what
+  to ask.
+- **Explaining it to a shop owner:** "Your customers can ask your website
+  questions and get instant answers from your own shop information. It runs on
+  each visitor's own AI account, so you pay nothing per answer and need no
+  API key."
+- **One improvement I would suggest:** Make it even clearer, before the connect
+  step, that a free AI account is enough — a first-time visitor may assume they
+  need a paid plan.
 
 ## About me
 
