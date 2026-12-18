@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ask My Shop — AI Connect demo by Jeremiah Adindu</title>
+<meta name="description" content="A plain HTML demo of TensorPass AI Connect: an AI chat popup on a small Nigerian phone-accessories shop page, answering from the shop's own information.">
+<style>
+  :root {
+    --bg: #f7f5f0;
+    --surface: #ffffff;
+    --ink: #1c2420;
+    --muted: #5b6a62;
+    --accent: #0e7a4f;
+    --accent-soft: #e3f2ea;
+    --border: #e2ded2;
+    --radius: 14px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.55;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 20px 72px; }
+  header {
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    padding: 18px 0;
+    margin-bottom: 36px;
+  }
+  header .wrap { padding-bottom: 0; display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+  .logo { font-weight: 800; font-size: 1.25rem; letter-spacing: -0.02em; }
+  .logo span { color: var(--accent); }
+  .tag { font-size: 0.85rem; color: var(--muted); }
+  h1 { font-size: clamp(1.9rem, 5vw, 2.7rem); line-height: 1.12; letter-spacing: -0.03em; margin-bottom: 14px; }
+  .lede { font-size: 1.08rem; color: var(--muted); max-width: 640px; margin-bottom: 20px; }
+  .try {
+    background: var(--accent-soft);
+    border: 1px solid #c4e4d3;
+    border-radius: var(--radius);
+    padding: 16px 20px;
+    margin-bottom: 36px;
+    font-size: 0.98rem;
+  }
+  .try strong { color: var(--accent); }
+  h2 { font-size: 1.35rem; letter-spacing: -0.02em; margin: 36px 0 14px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px;
+  }
+  .card h3 { font-size: 1rem; margin-bottom: 4px; }
+  .card p { font-size: 0.9rem; color: var(--muted); margin-bottom: 10px; }
+  .price { font-weight: 800; color: var(--accent); font-size: 1.05rem; }
+  .faq { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 6px 20px; }
+  .faq details { border-bottom: 1px solid var(--border); padding: 14px 0; }
+  .faq details:last-child { border-bottom: none; }
+  .faq summary { font-weight: 650; cursor: pointer; }
+  .faq p { color: var(--muted); font-size: 0.95rem; margin-top: 8px; }
+  .notes {
+    background: #fffdf4;
+    border: 1px dashed #d9c97a;
+    border-radius: var(--radius);
+    padding: 18px 20px;
+    font-size: 0.95rem;
+  }
+  .notes ul { margin: 10px 0 0 20px; color: var(--muted); }
+  .notes li { margin-bottom: 6px; }
+  footer { margin-top: 44px; font-size: 0.88rem; color: var(--muted); border-top: 1px solid var(--border); padding-top: 18px; }
+  footer a { color: var(--accent); }
+  code { background: #eee9da; padding: 1px 6px; border-radius: 6px; font-size: 0.88em; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="logo">Arepo<span>Phones</span></div>
+    <div class="tag">Phone accessories · Arepo, Ogun State · Open Mon–Sat, 8am–8pm</div>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1>Ask my shop anything.</h1>
+  <p class="lede">
+    This is a small demo shop page with an AI chat built using
+    <strong>TensorPass AI Connect</strong>. The chat answers questions about the shop
+    using only the information on this page — and it runs on <em>your</em> AI account
+    through AI Wallet, so the shop pays nothing per answer.
+  </p>
+
+  <div class="try">
+    <strong>Try it:</strong> tap the chat button at the bottom corner and ask something like
+    “How much is the 20,000mAh power bank?”, “Do you deliver to Ikeja?” or
+    “My charging cable stopped working, what can I do?”
+    First time, the chat will ask you to connect your AI account — a free ChatGPT or
+    Muse account works.
+  </div>
+
+  <h2>Popular items</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>20,000mAh Power Bank</h3>
+      <p>Fast-charge, two USB ports + Type-C. Charges most phones 4–5 times.</p>
+      <div class="price">₦18,500</div>
+    </div>
+    <div class="card">
+      <h3>10,000mAh Power Bank</h3>
+      <p>Slim pocket size, one USB port + Type-C.</p>
+      <div class="price">₦11,000</div>
+    </div>
+    <div class="card">
+      <h3>Braided Type-C Cable (1m)</h3>
+      <p>Nylon-braided, 60W fast charging, 6-month replacement warranty.</p>
+      <div class="price">₦3,500</div>
+    </div>
+    <div class="card">
+      <h3>Wireless Earbuds</h3>
+      <p>Bluetooth 5.3, about 5 hours per charge, charging case included.</p>
+      <div class="price">₦14,000</div>
+    </div>
+    <div class="card">
+      <h3>Tempered Glass Screen Guard</h3>
+      <p>Fitted free in-store for most Tecno, Infinix, Samsung and iPhone models.</p>
+      <div class="price">₦2,000</div>
+    </div>
+    <div class="card">
+      <h3>Phone Stand + Ring Light (10")</h3>
+      <p>For content creators; three light modes, tripod included.</p>
+      <div class="price">₦16,500</div>
+    </div>
+  </div>
+
+  <h2>Frequently asked questions</h2>
+  <div class="faq">
+    <details>
+      <summary>Where is the shop and when are you open?</summary>
+      <p>We are in Arepo, Ogun State, near the Lagos–Ibadan Expressway. Open Monday to Saturday, 8am to 8pm. Closed on Sundays.</p>
+    </details>
+    <details>
+      <summary>Do you deliver, and what does it cost?</summary>
+      <p>Yes. Delivery within Arepo and Berger is ₦1,000, same day if you order before 4pm. Delivery to Ikeja and the Lagos mainland is ₦2,500, next day. We do not deliver outside Lagos and Ogun State yet.</p>
+    </details>
+    <details>
+      <summary>What payment methods do you accept?</summary>
+      <p>Bank transfer, debit card (POS) and cash in-store. For delivery orders, payment is by bank transfer before dispatch, or cash on delivery within Arepo only.</p>
+    </details>
+    <details>
+      <summary>What is your returns policy?</summary>
+      <p>Unused items in their original packaging can be returned within 7 days with your receipt. Faulty items are replaced within 14 days. Cables carry a 6-month replacement warranty; power banks carry a 3-month warranty.</p>
+    </details>
+    <details>
+      <summary>My charging cable stopped working. What can I do?</summary>
+      <p>First, try the cable with a different charger and a different phone to confirm the cable is the problem, and check the connector for dust or damage. If it is our braided Type-C cable and it is within 6 months, bring it with your receipt and we will replace it free.</p>
+    </details>
+    <details>
+      <summary>Do you repair phones?</summary>
+      <p>We do not repair phones in-house, but we can recommend a trusted technician nearby and we sell original-quality screens, batteries and charging ports for common models.</p>
+    </details>
+    <details>
+      <summary>How do I contact a human?</summary>
+      <p>Call or WhatsApp the shop on 0808 906 6289 during opening hours, or visit us in Arepo. This demo page is a sample shop built to test AI Connect, so please treat prices and stock as examples.</p>
+    </details>
+  </div>
+
+  <h2>Support notes (to complete after testing)</h2>
+  <div class="notes">
+    <p>
+      I built this page as a Support Specialist applicant testing the first-time-visitor
+      experience. After I test the chat end to end, I will replace these prompts with
+      my real observations:
+    </p>
+    <ul>
+      <li>What did the connect flow ask me to do, step by step? Where did I hesitate?</li>
+      <li>What does a visitor without AI Wallet see, and is the next step obvious?</li>
+      <li>Did the chat answer from the shop information only, or did it invent prices?</li>
+      <li>How would I explain this to a non-technical shop owner in two sentences?</li>
+      <li>One thing I would improve in the first-run experience, and why.</li>
+    </ul>
+  </div>
+
+  <footer>
+    Built by <strong>Jeremiah Adindu</strong> (Nigeria) — plain HTML/CSS/JavaScript, no framework,
+    no build step. The chat is two lines: one script tag for
+    <code>@tensorpass/aiconnect-elements</code> and one <code>&lt;aiconnect-chat&gt;</code> element.
+    Learn more at <a href="https://tensorpass.app">tensorpass.app</a>.
+    This is a demo shop; prices and stock are examples.
+  </footer>
+</main>
+
+<!-- TensorPass AI Connect: Web Components install (no build step, no API key).
+     The system prompt carries the shop facts because this demo has no MCP server;
+     the chat must answer only from these facts. -->
+<script src="https://cdn.jsdelivr.net/npm/@tensorpass/aiconnect-elements@0.1/dist/aiconnect-elements.js" defer></script>
+<aiconnect-chat
+  variant="popup"
+  heading="Ask ArepoPhones"
+  intro="Hi! Ask me about prices, delivery, returns or opening hours."
+  placeholder="Ask about the shop…"
+  suggestions='["How much is the 20,000mAh power bank?", "Do you deliver to Ikeja?", "My charging cable stopped working"]'
+  system="You are the support assistant for ArepoPhones, a small phone-accessories shop in Arepo, Ogun State, Nigeria. Answer questions using ONLY the shop information below. If the answer is not in this information, say you do not know and suggest contacting the shop on 0808 906 6289 during opening hours. Never invent prices, stock, or policies. Keep answers short, warm and clear, and give prices in naira (₦).
+
+SHOP INFORMATION:
+- Location: Arepo, Ogun State, near the Lagos-Ibadan Expressway.
+- Opening hours: Monday to Saturday, 8am to 8pm. Closed Sundays.
+- Contact: call or WhatsApp 0808 906 6289 during opening hours.
+- Products and prices: 20,000mAh power bank (fast-charge, two USB ports + Type-C) ₦18,500. 10,000mAh power bank (slim) ₦11,000. Braided Type-C cable 1m, 60W, 6-month replacement warranty, ₦3,500. Wireless earbuds, Bluetooth 5.3, about 5 hours per charge with case, ₦14,000. Tempered glass screen guard fitted free in-store for most Tecno, Infinix, Samsung and iPhone models, ₦2,000. Phone stand + 10-inch ring light with tripod, ₦16,500.
+- Delivery: within Arepo and Berger ₦1,000, same day if ordered before 4pm. Ikeja and Lagos mainland ₦2,500, next day. No delivery outside Lagos and Ogun State yet.
+- Payment: bank transfer, debit card (POS) and cash in-store. Delivery orders: bank transfer before dispatch, or cash on delivery within Arepo only.
+- Returns: unused items in original packaging within 7 days with receipt. Faulty items replaced within 14 days. Cables: 6-month replacement warranty. Power banks: 3-month warranty.
+- Cable troubleshooting: try a different charger and phone to confirm the cable is the fault; check connector for dust or damage. Braided Type-C cable within 6 months is replaced free with receipt.
+- Repairs: no in-house phone repairs; can recommend a nearby technician; sells screens, batteries and charging ports for common models.
+- This page is a demo shop built to test TensorPass AI Connect; prices and stock are examples. If asked about the demo itself, explain that the chat runs on the visitor's own AI account through AI Wallet and the shop pays nothing per answer.">
+</aiconnect-chat>
+
+</body>
+</html>
