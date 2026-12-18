@@ -63,17 +63,10 @@ Install AI Wallet (Chrome/Edge/Brave/Opera from the Chrome Web Store, or Firefox
 Add-ons; on a phone, the TensorPass app), connect a free AI account, open the
 page, tap the chat button, approve the site, and ask a question.
 
-## Host it on GitHub Pages
+## Hosting
 
-1. Create a new **public** repository on GitHub, e.g. `aiconnect-support-demo`.
-   Leave it empty (no README, no .gitignore) so uploading is clean.
-2. Upload `index.html` and this `README.md` to the repository root
-   (GitHub → your repo → **Add file → Upload files**, drag both files in, commit).
-3. Go to **Settings → Pages**. Under "Build and deployment", choose
-   **Deploy from a branch**, branch `main`, folder `/ (root)`, and save.
-4. Wait a minute, then open the Pages link GitHub shows
-   (`https://<your-username>.github.io/aiconnect-support-demo/`).
-5. Paste that live link at the top of this README and commit again.
+Hosted on GitHub Pages from this repository (branch `main`, root folder):
+https://drjmoney.github.io/aiconnect-support-demo/
 
 ## Screenshots
 
